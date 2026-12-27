@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Open tools by the team of Imagera</title>
-<meta name="description" content="Small free tools with open code: film titles that find the quiet part of a shot, names on maps, contrast on photos, webhooks, and AI marks in pictures.">
+<meta name="description" content="Small free tools with open code: neighbourhood posters, film titles that find the quiet part of a shot, names on maps, contrast on photos, webhooks, and AI marks in pictures.">
 <link rel="canonical" href="https://alexadams6ix.github.io/">
 <meta property="og:title" content="Open tools by the team of Imagera">
-<meta property="og:description" content="Small free tools with open code: film titles that find the quiet part of a shot, names on maps, contrast on photos, webhooks, and AI marks in pictures.">
+<meta property="og:description" content="Small free tools with open code: neighbourhood posters, film titles that find the quiet part of a shot, names on maps, contrast on photos, webhooks, and AI marks in pictures.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://alexadams6ix.github.io/">
 <meta property="og:image" content="https://alexadams6ix.github.io/share.jpg">
@@ -28,6 +28,8 @@ a:hover{color:#fff}
 a:focus-visible{outline:2px solid var(--key);outline-offset:3px;border-radius:4px}
 .demos{display:grid;grid-template-columns:1fr 1fr;gap:48px 32px;margin:56px 0 88px;padding:0;list-style:none}
 .demos img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;background:#1a1722;margin-bottom:16px}
+.demos li:first-child{grid-column:1/-1}
+.demos li:first-child img{aspect-ratio:1588/616}
 .ways{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:4px}
 .ways a{display:inline-flex;align-items:center;min-height:44px}
 section{display:grid;grid-template-columns:260px 1fr;gap:16px 48px;padding:36px 0;border-top:1px solid var(--line)}
@@ -52,8 +54,9 @@ dl{grid-template-columns:96px 1fr}
 <h1>Open tools by the team of Imagera</h1>
 <p>We make <a href="https://imagera.ai">Imagera</a>, a studio for AI pictures, films, voices and music. These are the small things we built beside it. The code is open and you can use it for free.</p>
 <ul class="demos">
+<li><img src="roof.webp" width="1280" height="497" alt="A wall of posters. Each one shows all buildings of one Toronto neighbourhood, in purple, green, blue, red or black."><h2>Every Roof</h2><p>A poster of your neighbourhood with all its buildings, drawn from the open data of the city. Toronto is ready: 158 neighbourhoods, free to print.</p><div class="ways"><a href="https://alexadams6ix.github.io/every-roof/toronto">Make a poster<span class="hid"> for Every Roof</span></a><a href="https://github.com/alexadams6ix/every-roof">Code<span class="hid"> for Every Roof</span></a></div></li>
 <li><img src="room.webp" width="960" height="540" alt="A hut on the ice at dusk, with a lantern in front. The title stands in the empty evening sky beside the hut."><h2>Room for Words</h2><p>Film titles that move to the quiet part of every shot and stretch to fill it. Try your own words, your own film or your camera.</p><div class="ways"><a href="https://alexadams6ix.github.io/room-for-words/">Open the demo<span class="hid"> for Room for Words</span></a><a href="https://github.com/alexadams6ix/room-for-words">Code<span class="hid"> for Room for Words</span></a></div></li>
-<li><img src="map.webp" width="960" height="538" alt="A satellite map of the Mediterranean. Each name stands in the middle of its own sea."><h2>Words on a map</h2><p>Place names that find a calm spot by themselves, in a colour you can read there. They step aside for markers.</p><div class="ways"><a href="https://alexadams6ix.github.io/Leaflet.CalmSpot/demo/">Leaflet demo<span class="hid"> for Words on a map</span></a><a href="https://alexadams6ix.github.io/maplibre-gl-calm-spot/demo/">MapLibre demo<span class="hid"> for Words on a map</span></a><a href="https://github.com/alexadams6ix/Leaflet.CalmSpot">Code<span class="hid"> for Words on a map</span></a></div></li>
+<li><img src="map.webp" width="960" height="538" alt="A satellite map of the Mediterranean. Each name stands in the middle of its own sea." loading="lazy"><h2>Words on a map</h2><p>Place names that find a calm spot by themselves, in a colour you can read there. They step aside for markers.</p><div class="ways"><a href="https://alexadams6ix.github.io/Leaflet.CalmSpot/demo/">Leaflet demo<span class="hid"> for Words on a map</span></a><a href="https://alexadams6ix.github.io/maplibre-gl-calm-spot/demo/">MapLibre demo<span class="hid"> for Words on a map</span></a><a href="https://github.com/alexadams6ix/Leaflet.CalmSpot">Code<span class="hid"> for Words on a map</span></a></div></li>
 <li><img src="contrast.webp" width="960" height="540" alt="Storybook with white words on a bright photo. A panel below says that two texts can’t be read." loading="lazy"><h2>Photo contrast</h2><p>Finds words on photos, gradients and videos that people can’t read, and says which shade would help. For Storybook.</p><div class="ways"><a href="https://alexadams6ix.github.io/storybook-addon-photo-contrast/">Open the demo<span class="hid"> for Photo contrast</span></a><a href="https://github.com/alexadams6ix/storybook-addon-photo-contrast">Code<span class="hid"> for Photo contrast</span></a></div></li>
 <li><img src="cutout.webp" width="960" height="557" alt="A scooter, a boat and a camera: each photo, what the model MODNet kept of it, and what the model BEN2 kept of it." loading="lazy"><h2>Background removal in the browser</h2><p>Five open models on the same 100 pictures, side by side. Three of them run on the page with your own photo.</p><div class="ways"><a href="https://alexadams6ix.github.io/browser-background-removal/">See the results<span class="hid"> for Background removal in the browser</span></a><a href="https://github.com/alexadams6ix/browser-background-removal">Code<span class="hid"> for Background removal in the browser</span></a></div></li>
 </ul>
